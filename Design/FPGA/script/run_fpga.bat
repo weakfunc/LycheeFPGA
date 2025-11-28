@@ -1,0 +1,1 @@
+%SystemRoot%\system32\cmd.exe /k C:\Xilinx\Vivado\2021.1\bin\vivado.bat -mode tcl -source run_fpga.tcl
