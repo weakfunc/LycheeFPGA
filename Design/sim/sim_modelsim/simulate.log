@@ -1,0 +1,216 @@
+# //  ModelSim SE-64 2019.2 Apr 17 2019
+# //
+# //  Copyright 1991-2019 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do {top_tb_simulate.do}
+# vsim -voptargs=""+acc"" -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm -lib xil_defaultlib xil_defaultlib.top_tb xil_defaultlib.glbl 
+# Start time: 15:21:22 on Nov 29,2025
+# ** Note: (vsim-3812) Design is being optimized...
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2583):         task_ram_col (col_wr_ram_b_wea_tmp[0], col_wr_ram_b_web_tmp[0], col_wr_ram_b_dib_tmp[7:0], col_wr_ram_b_dipb_tmp[0], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_0 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2583): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2583): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2587):         task_ram_col (col_wr_ram_b_wea_tmp[1], col_wr_ram_b_web_tmp[1], col_wr_ram_b_dib_tmp[15:8], col_wr_ram_b_dipb_tmp[1], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_1 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+1)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2587): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2587): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2591):         task_ram_col (col_wr_ram_b_wea_tmp[2], col_wr_ram_b_web_tmp[2], col_wr_ram_b_dib_tmp[23:16], col_wr_ram_b_dipb_tmp[2], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_2 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+2)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2591): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2591): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2595):         task_ram_col (col_wr_ram_b_wea_tmp[3], col_wr_ram_b_web_tmp[3], col_wr_ram_b_dib_tmp[31:24], col_wr_ram_b_dipb_tmp[3], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_3 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+3)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2595): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2595): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2599):         task_ram_col (col_wr_ram_b_wea_tmp[4], col_wr_ram_b_web_tmp[4], col_wr_ram_b_dib_tmp[39:32], col_wr_ram_b_dipb_tmp[4], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_4 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+4)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2599): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2599): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2603):         task_ram_col (col_wr_ram_b_wea_tmp[5], col_wr_ram_b_web_tmp[5], col_wr_ram_b_dib_tmp[47:40], col_wr_ram_b_dipb_tmp[5], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_5 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+5)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2603): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2603): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2607):         task_ram_col (col_wr_ram_b_wea_tmp[6], col_wr_ram_b_web_tmp[6], col_wr_ram_b_dib_tmp[55:48], col_wr_ram_b_dipb_tmp[6], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_6 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+6)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2607): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2607): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2611):         task_ram_col (col_wr_ram_b_wea_tmp[7], col_wr_ram_b_web_tmp[7], col_wr_ram_b_dib_tmp[63:56], col_wr_ram_b_dipb_tmp[7], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_7 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+7)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2611): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2611): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2710):         task_ram_ox (ox_wr_ram_b_wea_tmp[0], ox_wr_ram_b_web_tmp[0], ox_wr_ram_b_dib_tmp[7:0], ox_wr_ram_b_dipb_tmp[0], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_0 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2710): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2710): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2714):         task_ram_ox (ox_wr_ram_b_wea_tmp[1], ox_wr_ram_b_web_tmp[1], ox_wr_ram_b_dib_tmp[15:8], ox_wr_ram_b_dipb_tmp[1], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_1 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+1)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2714): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2714): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2718):         task_ram_ox (ox_wr_ram_b_wea_tmp[2], ox_wr_ram_b_web_tmp[2], ox_wr_ram_b_dib_tmp[23:16], ox_wr_ram_b_dipb_tmp[2], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_2 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+2)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2718): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2718): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2722):         task_ram_ox (ox_wr_ram_b_wea_tmp[3], ox_wr_ram_b_web_tmp[3], ox_wr_ram_b_dib_tmp[31:24], ox_wr_ram_b_dipb_tmp[3], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_3 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+3)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2722): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2722): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2726):         task_ram_ox (ox_wr_ram_b_wea_tmp[4], ox_wr_ram_b_web_tmp[4], ox_wr_ram_b_dib_tmp[39:32], ox_wr_ram_b_dipb_tmp[4], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_4 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+4)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2726): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2726): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2730):         task_ram_ox (ox_wr_ram_b_wea_tmp[5], ox_wr_ram_b_web_tmp[5], ox_wr_ram_b_dib_tmp[47:40], ox_wr_ram_b_dipb_tmp[5], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_5 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+5)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2730): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2730): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2734):         task_ram_ox (ox_wr_ram_b_wea_tmp[6], ox_wr_ram_b_web_tmp[6], ox_wr_ram_b_dib_tmp[55:48], ox_wr_ram_b_dipb_tmp[6], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_6 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+6)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2734): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2734): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2738):         task_ram_ox (ox_wr_ram_b_wea_tmp[7], ox_wr_ram_b_web_tmp[7], ox_wr_ram_b_dib_tmp[63:56], ox_wr_ram_b_dipb_tmp[7], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_7 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+7)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2738): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2738): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2828):         task_ram (wr_ram_b_web_tmp[0], dib_tmp[7:0], dipb_tmp[0], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_0 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2828): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2828): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2829):         task_ram (wr_ram_b_web_tmp[1], dib_tmp[15:8], dipb_tmp[1], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_1 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+1)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2829): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2829): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2830):         task_ram (wr_ram_b_web_tmp[2], dib_tmp[23:16], dipb_tmp[2], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_2 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+2)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2830): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2830): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2831):         task_ram (wr_ram_b_web_tmp[3], dib_tmp[31:24], dipb_tmp[3], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_3 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+3)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2831): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2831): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2832):         task_ram (wr_ram_b_web_tmp[4], dib_tmp[39:32], dipb_tmp[4], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_4 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+4)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2832): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2832): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2833):         task_ram (wr_ram_b_web_tmp[5], dib_tmp[47:40], dipb_tmp[5], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_5 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+5)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2833): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2833): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2834):         task_ram (wr_ram_b_web_tmp[6], dib_tmp[55:48], dipb_tmp[6], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_6 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+6)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2834): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2834): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2835):         task_ram (wr_ram_b_web_tmp[7], dib_tmp[63:56], dipb_tmp[7], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_7 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+7)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2835): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB36E1.v(2835): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2212):         task_ram_col (col_wr_ram_b_wea_tmp[0], col_wr_ram_b_web_tmp[0], col_wr_ram_b_dib_tmp[7:0], col_wr_ram_b_dipb_tmp[0], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_0 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2212): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2212): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2216):         task_ram_col (col_wr_ram_b_wea_tmp[1], col_wr_ram_b_web_tmp[1], col_wr_ram_b_dib_tmp[15:8], col_wr_ram_b_dipb_tmp[1], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_1 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+1)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2216): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2216): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2220):         task_ram_col (col_wr_ram_b_wea_tmp[2], col_wr_ram_b_web_tmp[2], col_wr_ram_b_dib_tmp[23:16], col_wr_ram_b_dipb_tmp[2], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_2 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+2)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2220): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2220): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2224):         task_ram_col (col_wr_ram_b_wea_tmp[3], col_wr_ram_b_web_tmp[3], col_wr_ram_b_dib_tmp[31:24], col_wr_ram_b_dipb_tmp[3], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_3 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+3)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2224): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2224): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2228):         task_ram_col (col_wr_ram_b_wea_tmp[4], col_wr_ram_b_web_tmp[4], col_wr_ram_b_dib_tmp[39:32], col_wr_ram_b_dipb_tmp[4], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_4 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+4)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2228): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2228): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2232):         task_ram_col (col_wr_ram_b_wea_tmp[5], col_wr_ram_b_web_tmp[5], col_wr_ram_b_dib_tmp[47:40], col_wr_ram_b_dipb_tmp[5], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_5 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+5)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2232): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2232): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2236):         task_ram_col (col_wr_ram_b_wea_tmp[6], col_wr_ram_b_web_tmp[6], col_wr_ram_b_dib_tmp[55:48], col_wr_ram_b_dipb_tmp[6], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_6 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+6)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2236): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2236): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2240):         task_ram_col (col_wr_ram_b_wea_tmp[7], col_wr_ram_b_web_tmp[7], col_wr_ram_b_dib_tmp[63:56], col_wr_ram_b_dipb_tmp[7], mem[col_wr_ram_b_addrb_tmp[14:6]][wb_width_7 +: wb_width_n], memp[col_wr_ram_b_addrb_tmp[14:6]][(index+7)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2240): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2240): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2339):         task_ram_ox (ox_wr_ram_b_wea_tmp[0], ox_wr_ram_b_web_tmp[0], ox_wr_ram_b_dib_tmp[7:0], ox_wr_ram_b_dipb_tmp[0], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_0 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2339): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2339): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2343):         task_ram_ox (ox_wr_ram_b_wea_tmp[1], ox_wr_ram_b_web_tmp[1], ox_wr_ram_b_dib_tmp[15:8], ox_wr_ram_b_dipb_tmp[1], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_1 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+1)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2343): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2343): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2347):         task_ram_ox (ox_wr_ram_b_wea_tmp[2], ox_wr_ram_b_web_tmp[2], ox_wr_ram_b_dib_tmp[23:16], ox_wr_ram_b_dipb_tmp[2], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_2 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+2)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2347): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2347): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2351):         task_ram_ox (ox_wr_ram_b_wea_tmp[3], ox_wr_ram_b_web_tmp[3], ox_wr_ram_b_dib_tmp[31:24], ox_wr_ram_b_dipb_tmp[3], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_3 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+3)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2351): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2351): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2355):         task_ram_ox (ox_wr_ram_b_wea_tmp[4], ox_wr_ram_b_web_tmp[4], ox_wr_ram_b_dib_tmp[39:32], ox_wr_ram_b_dipb_tmp[4], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_4 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+4)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2355): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2355): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2359):         task_ram_ox (ox_wr_ram_b_wea_tmp[5], ox_wr_ram_b_web_tmp[5], ox_wr_ram_b_dib_tmp[47:40], ox_wr_ram_b_dipb_tmp[5], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_5 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+5)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2359): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2359): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2363):         task_ram_ox (ox_wr_ram_b_wea_tmp[6], ox_wr_ram_b_web_tmp[6], ox_wr_ram_b_dib_tmp[55:48], ox_wr_ram_b_dipb_tmp[6], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_6 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+6)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2363): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2363): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2367):         task_ram_ox (ox_wr_ram_b_wea_tmp[7], ox_wr_ram_b_web_tmp[7], ox_wr_ram_b_dib_tmp[63:56], ox_wr_ram_b_dipb_tmp[7], mem[ox_wr_ram_b_addrb_tmp[14:6]][wb_width_7 +: wb_width_n], memp[ox_wr_ram_b_addrb_tmp[14:6]][(index+7)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2367): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2367): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2457):         task_ram (wr_ram_b_web_tmp[0], dib_tmp[7:0], dipb_tmp[0], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_0 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2457): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2457): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2458):         task_ram (wr_ram_b_web_tmp[1], dib_tmp[15:8], dipb_tmp[1], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_1 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+1)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2458): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2458): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2459):         task_ram (wr_ram_b_web_tmp[2], dib_tmp[23:16], dipb_tmp[2], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_2 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+2)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2459): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2459): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2460):         task_ram (wr_ram_b_web_tmp[3], dib_tmp[31:24], dipb_tmp[3], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_3 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+3)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2460): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2460): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2461):         task_ram (wr_ram_b_web_tmp[4], dib_tmp[39:32], dipb_tmp[4], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_4 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+4)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2461): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2461): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2462):         task_ram (wr_ram_b_web_tmp[5], dib_tmp[47:40], dipb_tmp[5], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_5 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+5)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2462): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2462): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2463):         task_ram (wr_ram_b_web_tmp[6], dib_tmp[55:48], dipb_tmp[6], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_6 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+6)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2463): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2463): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+###### C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2464):         task_ram (wr_ram_b_web_tmp[7], dib_tmp[63:56], dipb_tmp[7], mem[wr_ram_b_addrb_tmp[14:6]][wb_width_7 +: wb_width_n], memp[wr_ram_b_addrb_tmp[14:6]][(index+7)+:1]);
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2464): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# ** Warning: C:\Xilinx\Vivado\2021.1\data\verilog\src\unisims\RAMB18E1.v(2464): (vopt-2697) End index of part-select into 'mem' is out of bounds.
+# Loading work.top_tb(fast)
+# Loading work.dds_gen(fast)
+# Loading unisims_ver.GND(fast)
+# Loading unisims_ver.LUT2(fast)
+# Loading unisims_ver.FDRE(fast)
+# Loading unisims_ver.CARRY4(fast)
+# Loading unisims_ver.LUT2(fast__1)
+# Loading unisims_ver.LUT3(fast)
+# Loading unisims_ver.SRL16E(fast)
+# Loading unisims_ver.RAMB36E1(fast)
+# Loading unisims_ver.RB36_INTERNAL_VLOG(fast)
+# Loading unisims_ver.RAMB36E1(fast__1)
+# Loading unisims_ver.RAMB36E1(fast__2)
+# Loading unisims_ver.RAMB36E1(fast__3)
+# Loading unisims_ver.RAMB36E1(fast__4)
+# Loading unisims_ver.RAMB36E1(fast__5)
+# Loading unisims_ver.RAMB36E1(fast__6)
+# Loading unisims_ver.RAMB18E1(fast)
+# Loading unisims_ver.RB18_INTERNAL_VLOG(fast)
+# Loading unisims_ver.LUT3(fast__1)
+# Loading unisims_ver.LUT4(fast)
+# Loading unisims_ver.LUT5(fast)
+# Loading unisims_ver.LUT6(fast)
+# Loading unisims_ver.LUT4(fast__1)
+# Loading unisims_ver.LUT5(fast__1)
+# Loading unisims_ver.LUT5(fast__2)
+# Loading unisims_ver.LUT6(fast__1)
+# Loading unisims_ver.LUT4(fast__2)
+# Loading unisims_ver.LUT5(fast__3)
+# Loading unisims_ver.LUT6(fast__2)
+# Loading unisims_ver.LUT5(fast__4)
+# Loading unisims_ver.LUT6(fast__3)
+# Loading unisims_ver.LUT6(fast__4)
+# Loading unisims_ver.LUT6(fast__5)
+# Loading unisims_ver.LUT6(fast__6)
+# Loading unisims_ver.LUT3(fast__2)
+# Loading unisims_ver.LUT4(fast__3)
+# Loading unisims_ver.LUT5(fast__5)
+# Loading unisims_ver.LUT6(fast__7)
+# Loading unisims_ver.LUT6(fast__8)
+# Loading unisims_ver.LUT3(fast__3)
+# Loading unisims_ver.LUT3(fast__4)
+# Loading unisims_ver.LUT3(fast__5)
+# Loading unisims_ver.LUT3(fast__6)
+# Loading unisims_ver.FDRE(fast__1)
+# Loading work.glbl(fast)
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: hgm  Hostname: DESKTOP-0189RET  ProcessID: 34544
+#           Attempting to use alternate WLF file "./wlfthxh23d".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlfthxh23d
+# ** Error: invalid command name ""
+# Executing ONERROR command at macro ./wave.do line 9
+# End time: 15:21:42 on Nov 29,2025, Elapsed time: 0:00:20
+# Errors: 3, Warnings: 98

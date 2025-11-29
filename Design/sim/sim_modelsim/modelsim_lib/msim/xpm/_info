@@ -1,0 +1,449 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+!s11f vlog 2019.2 2019.04, Apr 17 2019
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Desktop/LycheeFPGA/Design/FPGA/proj/prj.sim/sim_1/behav/modelsim
+vasym_bwe_bb
+Z1 !s10a 1623391725
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1764386524
+!i10b 1
+!s100 GMY8b0dF<AakalFn`ak1m2
+!s11b GLXNCzgWU;bRO`OMck3n;0
+I^^a9nEUPmonfdCDE=DYN?2
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1623391725
+Z6 8C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv
+Z7 FC:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv
+L0 8067
+Z8 OL;L;2019.2;69
+r1
+!s85 0
+31
+Z9 !s108 1764386524.000000
+Z10 !s107 C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv|C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv|
+Z11 !s90 -incr|-mfcu|-sv|-L|axi_vip_v1_1_10|-L|processing_system7_vip_v1_0_12|-L|xilinx_vip|-work|xpm|+incdir+../../../../prj.gen/sources_1/bd/mcu_design/ipshared/ec67/hdl|+incdir+../../../../prj.gen/sources_1/bd/mcu_design/ipshared/f42d/hdl|+incdir+C:/Xilinx/Vivado/2021.1/data/xilinx_vip/include|C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv|C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv|
+!i113 0
+Z12 o-mfcu -sv -L axi_vip_v1_1_10 -L processing_system7_vip_v1_0_12 -L xilinx_vip -work xpm -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z13 !s92 -mfcu -sv -L axi_vip_v1_1_10 -L processing_system7_vip_v1_0_12 -L xilinx_vip -work xpm +incdir+../../../../prj.gen/sources_1/bd/mcu_design/ipshared/ec67/hdl +incdir+../../../../prj.gen/sources_1/bd/mcu_design/ipshared/f42d/hdl +incdir+C:/Xilinx/Vivado/2021.1/data/xilinx_vip/include -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 tCvgOpt 0
+Pvcomponents
+DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z15 w1623391724
+R0
+8C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_VCOMP.vhd
+FC:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_VCOMP.vhd
+l0
+L11
+V9:3U_H2cANb;L94J:hnfG0
+!s100 H0c[:`mBkjUc6^9aHX<U92
+OL;C;2019.2;69
+31
+!s110 1764387456
+!i10b 1
+!s108 1764387456.000000
+!s90 -93|-work|xpm|C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_VCOMP.vhd|
+!s107 C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_VCOMP.vhd|
+!i113 0
+o-93 -work xpm
+tExplicit 1 CvgOpt 0
+vxpm_cdc_array_single
+Z16 !s10a 1623391724
+R2
+R3
+!i10b 1
+!s100 QPW77WUTPPj`@MMb@j61=3
+!s11b IX6m8B>VmAO1c7D@]Yf6I0
+IWXVCcoYR6C=45=7z@JI5m3
+R4
+S1
+R0
+R15
+Z17 8C:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv
+Z18 FC:/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv
+L0 903
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_async_rst
+R16
+R2
+R3
+!i10b 1
+!s100 `R5LQEcoONz?HB8^R8_=d1
+!s11b lgm>VMl[^76eQQj?HbegF2
+IhWL52[B3<jzH1d3;LKOEe0
+R4
+S1
+R0
+R15
+R17
+R18
+L0 1175
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_gray
+R16
+R2
+R3
+!i10b 1
+!s100 eAQSE:474:_j3:;I0iEJl3
+!s11b [2MnJ`cQ`b8zN]GA:M<Sc1
+I8O9A[_kFb>i7^?=HZbT0n1
+R4
+S1
+R0
+R15
+R17
+R18
+L0 284
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_handshake
+R16
+R2
+R3
+!i10b 1
+!s100 X[?H^<a];RQ7eMk^5z2z]3
+!s11b CY=[QZ[E<LNBHPBQTRDb:0
+IGTc[2OD^W^;@6YO6FfBSI2
+R4
+S1
+R0
+R15
+R17
+R18
+L0 469
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_low_latency_handshake
+R16
+R2
+R3
+!i10b 1
+!s100 bb^5kAfRjhFT[YdK<5MgA2
+!s11b HY:>aIIFRI7DZj374oJmM1
+I[]fnmJjd`h7<c4J`jDPHb3
+R4
+S1
+R0
+R15
+R17
+R18
+L0 1265
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_pulse
+R16
+R2
+R3
+!i10b 1
+!s100 fJl>bAP@XoFmBFSCN6lX=2
+!s11b 5=Z<JYWW8SLODDld@H7M20
+IKii;Zm94OnE<AkiNgB<GU3
+R4
+S1
+R0
+R15
+R17
+R18
+L0 715
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_single
+R16
+R2
+R3
+!i10b 1
+!s100 7JzWzFH3Ag`]57FDWE:lm2
+!s11b 1Qodmd@BXH^n=GijKng0H1
+IdlIIRi:Qkj7^PGKU4MP@J0
+R4
+S1
+R0
+R15
+R17
+R18
+L0 153
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_cdc_sync_rst
+R16
+R2
+R3
+!i10b 1
+!s100 NZZeB@jo@ac9fnnH3bN;S1
+!s11b jjZDAeNbmO8Q3Xh5i]X1^1
+IXEYS]03a9QB@UmX:dJcHU0
+R4
+S1
+R0
+R15
+R17
+R18
+L0 1059
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_base
+R1
+R2
+R3
+!i10b 1
+!s100 kCGeXCMmGI_L5XenAZ<]=0
+!s11b Ac?Yca]V]RO51MQ4d>RE=1
+I_`>7MkO>clcAU1zS:]_I30
+R4
+S1
+R0
+R5
+R6
+R7
+L0 57
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_dpdistram
+R1
+R2
+R3
+!i10b 1
+!s100 WiS6Q>^6MgWDm4QlY^43L0
+!s11b W1ZMQ<=:KY<gOE<;K1]<n2
+Iz:`6MAU8^FaA`TR^ENnZ20
+R4
+S1
+R0
+R5
+R6
+R7
+L0 8128
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_dprom
+R1
+R2
+R3
+!i10b 1
+!s100 L2XjOE@VF]VEMiOfRK2[`0
+!s11b [bP_k85j2_zZ7n5QBAkkP3
+IPTA6nIHSzKEanhF]m6@>X0
+R4
+S1
+R0
+R5
+R6
+R7
+L0 8270
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_sdpram
+R1
+R2
+R3
+!i10b 1
+!s100 FzzSS3JUQEGE>PDNTJohF0
+!s11b zYI7VmAWV9ng962bU7;z=1
+Id0_Q@7odUlNK]ICEzKo;i2
+R4
+S1
+R0
+R5
+R6
+R7
+L0 8435
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_spram
+R1
+R2
+R3
+!i10b 1
+!s100 iB1^6@oM2f9cfo?Bi0KQG1
+!s11b H>A]Y68^DdKD9PHP:jAI^3
+ImWd9M?7;7??54U1lKJE]O3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 8603
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_sprom
+R1
+R2
+R3
+!i10b 1
+!s100 g:;eTnafBghQBL46dlUQX3
+!s11b geaFak@Gm11]NVBe@4FQ02
+Iz5omPU>o_YoUC5eR9Wh^@1
+R4
+S1
+R0
+R5
+R6
+R7
+L0 8760
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+vxpm_memory_tdpram
+R1
+R2
+R3
+!i10b 1
+!s100 X5B@eH6RhWTicz:hHL@1O2
+!s11b 3Nej1Zl:d<ASZXE9WWXHY1
+Ic3GHJ7Cgm9Uo6OXEZ:c^33
+R4
+S1
+R0
+R5
+R6
+R7
+L0 8905
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14

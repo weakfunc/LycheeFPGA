@@ -1,0 +1,153 @@
+m255
+K4
+z2
+!s11e vcom 2019.2 2019.04, Apr 17 2019
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Desktop/LycheeFPGA/Design/FPGA/proj/prj.sim/sim_1/behav/modelsim
+E59TBbQ8IA/qC3PH5c0COQxsjRQq1JIk9/WLQbqFoNYY=
+Z1 w1764387062
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+R0
+Z4 8../../../../prj.ip_user_files/ipstatic/hdl/xbip_pipe_v3_0_vh_rfs.vhd
+Z5 F../../../../prj.ip_user_files/ipstatic/hdl/xbip_pipe_v3_0_vh_rfs.vhd
+l0
+L87
+V:>B;aNe[66<dTllKcSnLX2
+!s100 bHAR@8_JiR[BXEDE=0^;R1
+Z6 OL;C;2019.2;69
+!i119 1
+!i8a 923528416
+31
+Z7 !s110 1764390355
+!i10b 1
+Z8 !s108 1764390355.000000
+Z9 !s90 -93|-work|xbip_pipe_v3_0_6|../../../../prj.ip_user_files/ipstatic/hdl/xbip_pipe_v3_0_vh_rfs.vhd|
+Z10 !s107 ../../../../prj.ip_user_files/ipstatic/hdl/xbip_pipe_v3_0_vh_rfs.vhd|
+!i113 0
+Z11 o-93 -work xbip_pipe_v3_0_6
+Z12 tExplicit 1 CvgOpt 0
+nfbcb96
+AXBZ2Mzbu4MQfx/KY6udzMA==
+Z13 DPx18 xbip_utils_v3_0_10 22 xbip_utils_v3_0_10_pkg 0 22 ]=DW]2i5iFe]68><QXVa:1
+Z14 DEx16 xbip_pipe_v3_0_6 20 xbip_pipe_v3_0_6_viv 0 22 Q8>Ak^bnJX]V<co;CdB6]1
+R2
+R3
+Z15 DEx4 work 16 xbip_pipe_v3_0_6 0 22 :>B;aNe[66<dTllKcSnLX2
+l87
+L87
+Z16 V4Z0kdi0i]Q80eQ@mL>DTV0
+Z17 !s100 4U`W4Td_lIG^fG2bD]TSh3
+R6
+!i119 1
+!i8a 1115536608
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+Z18 n7f03058
+P/I73ZazEiSq7Wq7usTw/mvJFXj62fO1Y78JzWPlmJj0=
+R2
+R3
+R1
+R0
+R4
+R5
+l0
+L87
+VSVlnKeVzj[1UjDm3O^KdQ2
+!s100 e0gPdM3;o4Y8807oJ`RGM1
+R6
+!i119 1
+!i8a 308062176
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+n9ca3af0
+E2GlWbnUbM4Ha9GtOsExxaHm8k8SskX+ZgXeCdRauho0=
+R1
+R13
+R2
+R3
+R0
+R4
+R5
+l0
+L87
+VQ8>Ak^bnJX]V<co;CdB6]1
+!s100 eL<TS[F^n`Mh4c]j6CYlf0
+R6
+!i119 1
+!i8a 359308768
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+nb9c98c6
+AQZLx/xRtni7U5GRgFpwzRw==
+R13
+R2
+R3
+Z19 DEx4 work 20 xbip_pipe_v3_0_6_viv 0 22 Q8>Ak^bnJX]V<co;CdB6]1
+l87
+L87
+Z20 Vl?QmPGbAli_mjNT8AIZ4a0
+Z21 !s100 8e<1;`K6TG5RfnG<9ibnK1
+R6
+!i119 1
+!i8a 1303849568
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+Z22 n7b05a8
+Pi4jJQ8/uBXGv4pzrsraJG/XH0VAjApAXfB8Wnx8Iveo=
+R2
+R3
+R1
+R0
+R4
+R5
+l0
+L87
+VN^1hfH4=XoLn[Im`hP[721
+!s100 MCU5K2J`lfGA]I16nizPO0
+R6
+!i119 1
+!i8a 957310320
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+nc1c6dc0

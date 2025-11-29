@@ -1,0 +1,333 @@
+m255
+K4
+z2
+!s11e vcom 2019.2 2019.04, Apr 17 2019
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Desktop/LycheeFPGA/Design/FPGA/proj/prj.sim/sim_1/behav/modelsim
+P+iHxxMLA372oWEM8nVbONIroA8xYLjdnzvE+P/Ptdu4=
+Z1 DPx19 xbip_bram18k_v3_0_6 23 xbip_bram18k_v3_0_6_pkg 0 22 OjmNDM9ja0dODJjR]Ro:P2
+Z2 DPx18 xbip_utils_v3_0_10 22 xbip_utils_v3_0_10_pkg 0 22 ]=DW]2i5iFe]68><QXVa:1
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z5 w1764387062
+R0
+Z6 8../../../../prj.ip_user_files/ipstatic/hdl/xbip_bram18k_v3_0_vh_rfs.vhd
+Z7 F../../../../prj.ip_user_files/ipstatic/hdl/xbip_bram18k_v3_0_vh_rfs.vhd
+l0
+L87
+V=QDJlo:?VWfzVlkUmHGK11
+!s100 1:f[hkJ[o@9Z5k>2aO9<91
+Z8 OL;C;2019.2;69
+!i119 1
+!i8a 514008240
+31
+Z9 !s110 1764390355
+!i10b 1
+Z10 !s108 1764390355.000000
+Z11 !s90 -93|-work|xbip_bram18k_v3_0_6|../../../../prj.ip_user_files/ipstatic/hdl/xbip_bram18k_v3_0_vh_rfs.vhd|
+Z12 !s107 ../../../../prj.ip_user_files/ipstatic/hdl/xbip_bram18k_v3_0_vh_rfs.vhd|
+!i113 0
+Z13 o-93 -work xbip_bram18k_v3_0_6
+Z14 tExplicit 1 CvgOpt 0
+n1b4aa27
+Ebm/Iwg/bwQx+HroRNCrKGuLft/luBPBF6Ym1yl5Rb8c=
+R5
+Z15 DPx19 xbip_bram18k_v3_0_6 20 xbip_bram18k_hdl_pkg 0 22 =QDJlo:?VWfzVlkUmHGK11
+R1
+Z16 DPx16 xbip_pipe_v3_0_6 25 xbip_pipe_v3_0_6_viv_comp 0 22 N^1hfH4=XoLn[Im`hP[721
+R2
+Z17 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z18 DPx4 ieee 15 std_logic_arith 0 22 [G314=:2zXJ`VORJe1J@Z1
+Z19 DPx4 ieee 18 std_logic_unsigned 0 22 ;eZjO2D4ZDz<]0>8AL<ne1
+R3
+R4
+R0
+R6
+R7
+l0
+L87
+VC0TV`Ek]Z=`efc>UFG0N>1
+!s100 =E?a]MTGhOHboOKQlDU@g2
+R8
+!i119 1
+!i8a 1234510672
+31
+Z20 !s110 1764390356
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+n2cf06ac
+AVBdmkEZ3bxvVXUALE6AYGg==
+R15
+R1
+R16
+R2
+R17
+R18
+R19
+R3
+R4
+Z21 DEx4 work 16 xbip_bram18k_rtl 0 22 C0TV`Ek]Z=`efc>UFG0N>1
+l87
+L87
+Z22 V[BLQzHDVhCSRCXW]5FJbK2
+Z23 !s100 Zn:lKzjLmNCUVoXXW4Ikl1
+R8
+!i119 1
+!i8a 1298566192
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Z24 n79ac
+EcZrTMCT34jj6lfPAKtiF+j2+YL1Mk0eqlLnBj4HS9Nw=
+R5
+R1
+R15
+R16
+R2
+Z25 DPx6 unisim 11 vcomponents 0 22 e7g`;f[_FUz[U?SF7OS@T1
+R17
+R18
+Z26 DPx4 ieee 16 std_logic_signed 0 22 C<aanc0R`<LWPSe[JYRP^3
+R3
+R4
+R0
+R6
+R7
+l0
+L87
+V0GdecA<8dCR[^PHze:o[>0
+!s100 6CdinVMBUAR<EGJY2bo9P0
+R8
+!i119 1
+!i8a 2083826592
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+nf060768
+AcfF705ifWshUqiBIyP1dFQ==
+R1
+R15
+R16
+R2
+R25
+R17
+R18
+R26
+R3
+R4
+Z27 DEx4 work 18 xbip_bram18k_synth 0 22 0GdecA<8dCR[^PHze:o[>0
+l87
+L87
+Z28 V8dj0gS2R`KMQanE?<]h5]2
+Z29 !s100 C?TAm4<OB8IX;JR2IfSEz3
+R8
+!i119 1
+!i8a 807065088
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Z30 n7b05a8
+EIZEk9p2nd84hrA5p0Uk7iafp5lTueYE1GXN1NRX8T44=
+R5
+Z31 DPx19 xbip_bram18k_v3_0_6 28 xbip_bram18k_v3_0_6_viv_comp 0 22 UWfD^5RPRVVACD;NGlkP60
+R2
+R1
+R3
+R4
+R0
+R6
+R7
+l0
+L87
+VdaPkNhz[I`K0zn6@DDKW12
+!s100 ^^Fm=[EFg5Pl`m9HD0gi@1
+R8
+!i119 1
+!i8a 587262000
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+n690ad6
+A3+0mSUWEjFhQCArbOBfQ+A==
+R31
+R2
+R1
+R3
+R4
+Z32 DEx4 work 19 xbip_bram18k_v3_0_6 0 22 daPkNhz[I`K0zn6@DDKW12
+l87
+L87
+Z33 Vh;VPDZc6Mh>7BEV2R?N?S3
+Z34 !s100 5j;4:j_>mEQ0m1U_^?2e:1
+R8
+!i119 1
+!i8a 697862768
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Z35 n7f03058
+P43oefBaF4Gy+1Bf1vFgDoN1Q9A/1fNs07U17KSCVchs=
+R2
+R3
+R4
+R5
+R0
+R6
+R7
+l0
+L87
+VOjmNDM9ja0dODJjR]Ro:P2
+!s100 KFGQ0XI@B2^Hhz4z6LT<h0
+R8
+!i119 1
+!i8a 831101056
+31
+b1
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+nadc1017
+BAPkkNrG2rsl3TPVMDgUs6A==
+Z36 DPx4 work 23 xbip_bram18k_v3_0_6_pkg 0 22 OjmNDM9ja0dODJjR]Ro:P2
+R2
+R3
+R4
+l0
+L87
+Z37 V4TAAZFYGgbUlce<XRLT@l3
+Z38 !s100 5NcH<e`:70ld_8;1_zN;^2
+R8
+!i119 1
+!i8a 1150425008
+31
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Z39 nbody
+EZFL+DkFZkKj+o/kZaqiOd6tCoLvhic8VAh1D71IPEo8=
+R5
+R1
+R2
+R15
+R3
+R4
+R0
+R6
+R7
+l0
+L87
+VT:`im:JlF:W4XGA?73ETI0
+!s100 cY^QHG8JRCQIXXL3Fad?E3
+R8
+!i119 1
+!i8a 1837980816
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+nadc0606
+AmGhrVSbxLTYWrD/DhEYA0g==
+R1
+R2
+R15
+R3
+R4
+Z40 DEx4 work 23 xbip_bram18k_v3_0_6_viv 0 22 T:`im:JlF:W4XGA?73ETI0
+l87
+L87
+Z41 VWYb`0eMLWN=ealgjY2mRR2
+Z42 !s100 XIKMToE5NR[b_>[4=lAYL3
+R8
+!i119 1
+!i8a 337143376
+31
+R20
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R30
+PhhU7cdqFa30WPcmY8MmseQ7Jl7kBLV75kGZO0IXjRE0=
+R2
+R1
+R3
+R4
+R5
+R0
+R6
+R7
+l0
+L87
+VUWfD^5RPRVVACD;NGlkP60
+!s100 YnM3D^cA3z0:WK`fRcfYC3
+R8
+!i119 1
+!i8a 704672288
+31
+R9
+!i10b 1
+R10
+R11
+R12
+!i113 0
+R13
+R14
+n286620

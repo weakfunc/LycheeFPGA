@@ -1,0 +1,99 @@
+m255
+K4
+z2
+!s11e vcom 2019.2 2019.04, Apr 17 2019
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dE:/Desktop/LycheeFPGA/Design/FPGA/proj/prj.sim/sim_1/behav/modelsim
+P58wvafCSzwU4r/xXWB961jgDEtDFaG9+GrKVxY1qKdY=
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z3 w1764387062
+R0
+Z4 8../../../../prj.ip_user_files/ipstatic/hdl/xbip_utils_v3_0_vh_rfs.vhd
+Z5 F../../../../prj.ip_user_files/ipstatic/hdl/xbip_utils_v3_0_vh_rfs.vhd
+l0
+L87
+V]=DW]2i5iFe]68><QXVa:1
+!s100 Q`HniT:]SZS0m`g]YTeQ21
+Z6 OL;C;2019.2;69
+!i119 1
+!i8a 753862624
+31
+b1
+Z7 !s110 1764390354
+!i10b 1
+Z8 !s108 1764390354.000000
+Z9 !s90 -93|-work|xbip_utils_v3_0_10|../../../../prj.ip_user_files/ipstatic/hdl/xbip_utils_v3_0_vh_rfs.vhd|
+Z10 !s107 ../../../../prj.ip_user_files/ipstatic/hdl/xbip_utils_v3_0_vh_rfs.vhd|
+!i113 0
+Z11 o-93 -work xbip_utils_v3_0_10
+Z12 tExplicit 1 CvgOpt 0
+nd48b467
+BeDI07ir6xyVpvLVgeQ0WZg==
+Z13 DPx4 work 22 xbip_utils_v3_0_10_pkg 0 22 ]=DW]2i5iFe]68><QXVa:1
+R1
+R2
+l0
+L87
+Z14 VokT@7]>aAfOL33EiV2iEn1
+Z15 !s100 5JNghf:U^^X7F]4BU@R;]3
+R6
+!i119 1
+!i8a 1475206544
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+Z16 nbody
+PQpHgCGZfWS3mfXv2bSx8AA==
+R3
+R0
+R4
+R5
+l0
+L87
+V4]BmWFeZIcL4c^iNg3eEH3
+!s100 MN597UZXaX^H27BofCznP0
+R6
+!i119 1
+!i8a 462181904
+31
+b1
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+na205600
+B3YsAmSrnOSF83fOlyvH5eA==
+Z17 DPx4 work 14 xcc_utils_v3_0 0 22 4]BmWFeZIcL4c^iNg3eEH3
+l0
+L87
+Z18 V;goJd3:QkgbU7^LaYdZ1`0
+Z19 !s100 66eE15i^;16Z>6Z4gmV;M2
+R6
+!i119 1
+!i8a 507130336
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 0
+R11
+R12
+R16
